@@ -1,0 +1,6 @@
+{
+  "name": "Daily Brief",
+  "description": "Executive-assistant daily breakdown generated locally in your browser from Excel sales and stock files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
